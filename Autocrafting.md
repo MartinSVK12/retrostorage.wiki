@@ -14,7 +14,7 @@ When you have the recipe discs configured with the recipes you want, you can put
 Each Assembler can process **9** Recipe Discs.
 
 ## Requesting
-Items in connected Assemblers should show up in a connected **Request Terminal**.
+Items in connected Assemblers should show up in a connected [Request Terminal](https://github.com/MartinSVK12/retrostorage/wiki/Terminals#request-terminal).
 You can then request them there.
 
 Items are of course taken from the storage network to fulfill the recipes. 
