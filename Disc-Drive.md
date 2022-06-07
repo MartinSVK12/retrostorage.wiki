@@ -1,4 +1,4 @@
-Used to store Storage Discs that will used in the storage network.
+Used to store [Storage Discs](https://github.com/MartinSVK12/retrostorage/wiki/Storage-Discs) that will used in the storage network.
 Can store 9 Storage Discs of any tier.
 
 A Disc Drive filled with Golden Storage Discs can store up to **589 815** stacks of items!
