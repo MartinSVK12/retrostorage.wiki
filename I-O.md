@@ -10,6 +10,6 @@ Will export whitelisted items from the network into an inventory touching this b
 Will export any items if there aren't any in the whitelist.
 
 ## Interface
-An advanced exporter that allows you to define 9 items that will appear in a Request Terminal connected to the network and that will be exported on demand to the connected inventory.
+An advanced exporter that allows you to define 9 items that will appear in a [Request Terminal](https://github.com/MartinSVK12/retrostorage/wiki/Terminals#request-terminal) connected to the network and that will be exported on demand to the connected inventory.
 
 Can be used to automate smelting for example.
