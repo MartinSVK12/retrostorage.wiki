@@ -1,4 +1,4 @@
-Chest that can read Storage Discs.
+Chest that can read [Storage Discs](https://github.com/MartinSVK12/retrostorage/wiki/Storage-Discs).
 
 
 Place a disc in the middle slot to view, insert and extract from that disc.
