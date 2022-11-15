@@ -23,3 +23,5 @@ Like the Importer you can define a slot to where items will be exported.
 An advanced exporter that allows you to define 9 items that will appear in a [Request Terminal](https://github.com/MartinSVK12/retrostorage/wiki/Terminals#request-terminal) connected to the network and that will be exported on demand to the connected inventory.
 
 Can be used to automate smelting for example.
+
+Learn more about Interfaces at the [Processing](https://github.com/MartinSVK12/retrostorage/wiki/Processing) page.
