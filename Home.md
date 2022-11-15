@@ -5,4 +5,4 @@ Currently supports b1.7.3 with Modloader.
 
 If there is something you don't understand and that isn't explained here, you can contact me in the [Modification Station](https://discord.gg/8Qky5XY) discord server (MartinSVK12#0075).
 
-_Wiki is W.I.P and is currently being updated._
+_Wiki last updated 15.11.2022, according to the features found at that time._
