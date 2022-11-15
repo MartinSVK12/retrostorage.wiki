@@ -25,4 +25,4 @@ These discs will then show up in a Request Terminal from where an adv. processin
 Contains tasks which an Adv. Interface will execute on request. Can be programmed inside a Process Programmer.
 
 ### Process Programmer
-See the [Process Programmer](https://github.com/MartinSVK12/retrostorage/wiki) page.
+See the [Process Programmer](https://github.com/MartinSVK12/retrostorage/wiki/Process-Programmer) page.
