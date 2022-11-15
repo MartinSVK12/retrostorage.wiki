@@ -10,4 +10,7 @@ The most basic network consists of:
 * Digital Terminal
 * Disc Drive
 
+![basicnetwork](https://user-images.githubusercontent.com/37455793/201990021-078f2168-7b71-4b48-b707-8a57c48847ab.png)
+
+
 Connecting the terminal and disc drive to the controller and adding any of the 7 Storage Discs to the disc drive will form the most basic network which you can start using.
