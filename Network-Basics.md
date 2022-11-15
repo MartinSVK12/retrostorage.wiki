@@ -1,7 +1,7 @@
 * Each network has to contain a Network Controller.
-* Network Controllers requires energy to run which can be supplied by clicking on the controller with Redstone Dust.
-* Clicking on the controller or sending it a redstone signal reloads it, it is a good idea to reload the controller when the network changes.
-* Devices can be connected by to network by connecting them to the Controller with Network Cables (gray/blue cable)
+* Network Controllers require energy to run which can be supplied by clicking on the controller with Redstone Dust, additionally if IC2 is installed, a Controller can get energy from adjacent IC2 batteries (Batbox, MFE, MFSU..)
+* Clicking on the controller or sending it a redstone signal will force a network reload.
+* Devices can be connected to a network by connecting them directly to a Controller or with Network Cables (gray/blue cable).
 * Energy usage then depends on how many devices are connected.
 
 ## Basic Network
