@@ -7,4 +7,4 @@ Use [HMI](https://github.com/rekadoodle/HowManyItems/releases) to find out the r
 
 If there is something you don't understand and that isn't explained here, you can contact me in the [Modification Station](https://discord.gg/8Qky5XY) discord server (MartinSVK12#0075).
 
-_Wiki last updated 4.12.2022, according to the features found at that time._
+_Wiki last updated 27.12.2022, according to the features found at that time._
